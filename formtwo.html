@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        h1{
+            text-align: center;
+            color: white;
+            padding-top: 35px;
+        }
+        .container{
+            background-color: orangered;
+            height: 98vh;
+            width: 96vw;
+            border-radius: 7px;
+            margin-top: 2px;
+            margin-left: 25px;
+        }
+        h2{
+            text-align: center;
+            padding-top: 40px;
+            padding-bottom: 20px;
+        }
+        .leftsection{
+            width: 20vw;
+            height: 55vh;
+            background-color: white;
+            margin-top: 100px;
+            margin-left: 350px;
+            border-top-left-radius: 7px;
+            border-bottom-left-radius: 7px;
+        }
+        .line{
+            width: 200px;
+            height: 2px;
+            background-color: rgb(192, 55, 5);
+            margin-left: 25px;
+        }
+        p{
+            text-align: center;
+            margin-top: 15px;
+            padding-bottom: 15px;
+        }
+        label{
+            margin-left: 25px;
+            font-weight: bold;
+            
+        }
+        input{
+            width: 200px;
+            height: 20px;
+            margin-left: 25px;
+            margin-top: 7px;
+            margin-bottom: 7px;
+        }
+        button{
+            margin-top: 7px;
+            margin-left: 25px;
+            width: 200px;
+            height: 25px;
+            background-color: orangered;
+            border-radius: 5px;
+            border: none;
+            /* color: white;
+            text-decoration: none; */
+        }
+        button a {
+            color: white;
+            text-decoration: none;
+    
+        }
+        .forgotpassword{
+            text-align: center;
+        }
+        .secondcontainer{
+            display: flex;
+            flex-direction: row;
+        }
+        .rightsection{
+            width: 20vw;
+            height: 55vh;
+            margin-top: 100px;
+        }
+        .rightsection img{
+            width: 257px;
+            height: 366px;        
+            border-top-right-radius: 7px;
+            border-bottom-right-radius: 7px;    
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            LOGIN FORM PAGE
+        </h1>
+        
+        <div class="secondcontainer">
+            <div class="leftsection">
+            <form>
+                <h2>
+                    LOGIN
+                </h2>
+                <div class="line">
+
+                </div>
+                <p>Explore the World!</p>
+                <label for="email">Email</label>
+                </br>
+                <input type="email" placeholder="abc@example.com">
+                <label for="password">Password</label>
+                </br>
+                <input type="password" placeholder="enter your password">
+                <button><a href="https://github.com/musman3584">Submit</a></button>
+                <p class="forgotpassword">Forgot Password?</p>
+            </form>
+        </div>
+        <div class="rightsection">
+            <img src="OIP.jpg" alt="image">
+        </div>
+        </div>
+
+    </div>
+</body>
+</html>
